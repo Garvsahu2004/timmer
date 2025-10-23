@@ -1,0 +1,22 @@
+body {
+            font-family: "Poppins", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to right, #434343, #000000);
+            color: #fff;
+        }
+
+        #time {
+            font-size: 48px;
+            font-weight: bold;
+            background: rgba(0,0,0,0.4);
+            padding: 20px 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        #time.expired {
+            background: rgba(255,0,0,0.5);
+        }
